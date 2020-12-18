@@ -1,0 +1,264 @@
+# 1) Mini Code Editor
+##### <span>Code inside the below image is from <a href="https://codepen.io/nocni_sovac/pen/poyabaB"> Codepen </a> by Zarko Rvovic (<a href="https://codepen.io/nocni_sovac">@nocni_sovac</a>) on <a href="https://codepen.io">CodePen</a>.</span>
+
+|  Mini Code Editor ( [PR](http://bit.ly/mini-code-editor-app ) ) |
+|:------------:|
+| <img src="https://user-images.githubusercontent.com/37651620/93988236-32647980-fda8-11ea-9052-3238ea4a42b2.png" width="900" />  |
+| <br/> It's Live 🎉 Visit here ==> https://mini-code-editor.netlify.app/ |
+
+<br/>
+<br/>
+
+---
+
+<br/>
+<br/>
+
+# 2) Community Chat App with react and firebase
+| Community Chat App with react and firebase ( [PR]( http://bit.ly/community-chat-app  ) ) |
+|:-------------:|
+|<img src="https://user-images.githubusercontent.com/37651620/94143516-a7f74500-fe8f-11ea-9105-188e31f1d62a.png" width="900"/> |
+| It's Live 🎉 Visit here ==> https://community-chat-app.netlify.app/ |
+ 
+<br/>
+
+---
+
+<br/>
+
+# 3) Dark Mode Toggle 
+|  Dark Mode Toggle ( [PR](http://bit.ly/dark-mode-toggle) )   |  
+|:----------:|
+|<img src="https://user-images.githubusercontent.com/37651620/94997593-f2816b80-05cb-11eb-8b99-8fa1fa71fada.png" width="900"/>|
+| It's Live 🎉 Visit here ==> https://dark-mode-switcher.netlify.app/ |
+
+<br/>
+
+---
+
+<br/>
+
+#  4) Notetaking notebook app 
+|  Notetaking notebook app  ( [PR]( http://bit.ly/notebook-app) )     |
+|:-------------:|
+| <img src="https://user-images.githubusercontent.com/37651620/94556131-54fd0380-027c-11eb-9926-c55a3130bb36.png" width="900" /> | 
+| It's Live 🎉 Visit here ==> https://notebook-app.netlify.app/ |
+
+<br/>
+
+---
+
+<br/>
+
+# 5) Conference Schedule App  
+|   Conference Schedule App       |            
+|:-----------------------------------:|
+| <img src="https://user-images.githubusercontent.com/37651620/94646070-2844fc80-030d-11eb-8fe5-cdc881f88d8c.png" width="900" />  | 
+| It's Live 🎉 Visit here ==> https://conference-schedule-app.netlify.app/ |
+
+<br/>
+
+---
+
+<br/>
+
+# 6) Tetris React Game
+|     Tetris React Game |       
+|:---------------------:|
+| <img src="https://user-images.githubusercontent.com/37651620/94886472-fd84b080-0492-11eb-9668-db1f2a612b8c.png" width="900" />  |
+|  It's Live 🎉 Visit here ==> https://tetramino-tetris.netlify.app/ |
+
+<br/>
+
+---
+
+<br/>
+
+#  7) Bookmark App
+|  Bookmark App |
+|:---------------:|
+|<img src="https://user-images.githubusercontent.com/37651620/94985851-ab6a8a80-0579-11eb-8f51-fa35d314c588.png" width="900"/>|
+|It's Live 🎉 Visit here ==>https://book-mark-react.netlify.app/ |
+
+<br/>
+
+---
+<br/>
+
+# 8) Fetch Movies 
+| Fetch Movies |
+|:---------------:|
+|<img src="https://user-images.githubusercontent.com/37651620/95007974-4b391e80-0635-11eb-91fb-040e6b55bfcf.png" width="900"/>|
+| It's Live 🎉 Visit here ==>https://fetch-movies.netlify.app/  |
+
+<br/>
+
+---
+<br/>
+
+# 9) Grocery List Manager
+
+| Grocery List Manager |
+|:---------------:|
+| <img src="https://user-images.githubusercontent.com/37651620/95011170-8136cc80-064e-11eb-9b4b-8200b1fdf290.png" width="900"/> |
+| It's Live 🎉 Visit here ==> https://grocery-list-manager.netlify.app/ |
+
+<br/>
+
+---
+<br/>
+
+# 10) Pokemon Info (pokedex) App.
+
+| Pokemon Info (pokedex) |
+|:---------------:|
+| <img src="https://user-images.githubusercontent.com/37651620/95025734-aefe2e80-06ab-11eb-9915-ffad4e7014ed.png" width="900"/> |
+| It's Live 🎉 Visit here ==> https://pokemon-info-app.netlify.app/ |
+
+<br/>
+
+---
+<br/>
+
+# 11) Budget Manager and Calculator.
+
+|Budget Manager and Calculator |
+|:---------------:|
+| <img src="https://user-images.githubusercontent.com/37651620/96116885-e91bcb80-0f08-11eb-8653-b0dbb082f68c.png" width="900"/> |
+| It's Live 🎉 Visit here ==> https://budget-manager-react.netlify.app/ |
+
+<br/>
+
+---
+<br/>
+
+
+# 12) Newsletter app.
+
+| Awesome Newsletter App |
+|:---------------:|
+| <img src="https://user-images.githubusercontent.com/37651620/97455969-80007300-1960-11eb-8be3-876c8f875c1e.png" width="900"/> |
+| It's Live 🎉 Visit here ==> https://newsletter-react-app.netlify.app/ |
+
+<br/>
+
+---
+<br/>
+
+# 13) Lofi Live music Player App.
+
+| Lofi Live music Player App |
+|:---------------:|
+| <img src="https://user-images.githubusercontent.com/37651620/98583627-c6ed5180-22ec-11eb-999d-c6921f61ac93.png" width="900"/> |
+| It's Live 🎉 Visit here ==>  https://music-player-react.netlify.app/ |
+
+<br/>
+
+---
+<br/>
+
+# 14) Space Invader Game.
+
+| Space Invader Game |
+|:---------------:|
+| <img src="https://user-images.githubusercontent.com/37651620/98832957-911fa880-2465-11eb-8249-f1507f39cd18.gif" width="900"/> |
+| It's Live 🎉 Visit here ==> https://space-invader-react.netlify.app/ |
+
+<br/>
+
+---
+<br/>
+
+# 15) Virtual Piano (React Musical Instrument).
+
+| Virtual Piano  |
+|:---------------:|
+| <img src="https://user-images.githubusercontent.com/37651620/100707288-8ad07c80-33d2-11eb-937c-8b38bb9d8ca1.png" width="900"/> |
+| It's Live 🎉 Visit here ==> https://virtual-piano-instrument.netlify.app/ |
+
+<br/>
+
+---
+<br/>
+
+---
+<br/>
+
+# 16) React moodboard (drag and drop images).
+
+| MoodBoard  |
+|:---------------:|
+| <img src="https://user-images.githubusercontent.com/37651620/101074345-bb7a0700-35c8-11eb-9bde-c9d9b12c63ba.gif" width="900"/> |
+| It's Live 🎉 Visit here ==> https://moodboard-dnd.netlify.app/ |
+
+<br/>
+
+---
+<br/>
+
+# 17) React Admin Dashboard.
+
+| Admin-Dashboard  |
+|:---------------:|
+| <img src="https://user-images.githubusercontent.com/37651620/101245506-7aebcc00-3735-11eb-9bc4-94dab2475dc1.gif" width="900"/> |
+| It's Live 🎉 Visit here ==> https://simple-admin-dashboard.netlify.app/ |
+
+<br/>
+
+---
+
+<br/>
+
+# 18) Wiki Search.
+
+| Wiki Search  |
+|:---------------:|
+| <img src="https://user-images.githubusercontent.com/37651620/101260703-b6988d00-3759-11eb-83dd-1b3b9242f658.gif" width="900"/> |
+| It's Live 🎉 Visit here ==> https://react-wiki-search.netlify.app/ |
+
+<br/>
+
+---
+
+<br/>
+
+# 19) Simple Chess Game.
+
+| Awesome Chess  |
+|:---------------:|
+| <img src="https://user-images.githubusercontent.com/37651620/101364822-1b272980-38cb-11eb-8854-ecb490203bc6.png" width="900"/> |
+| It's Live 🎉 Visit here ==> https://simple-chess-react.netlify.app/ |
+
+<br/>
+
+---
+
+<br/>
+
+# 20) Tesla Mileage Evaluator.
+
+| Tesla Mileage Evaluator |
+|:---------------:|
+| <img src="https://user-images.githubusercontent.com/37651620/101777840-22dd0d00-3b1b-11eb-8686-a3db95daae8c.gif" width="900"/> |
+| It's Live 🎉 Visit here ==> https://tesla-mileage.netlify.app/ |
+
+<br/>
+
+---
+
+<br/>
+
+
+# 21) Road Trip Map (MERN stack).
+
+| Road Trip Map |
+|:---------------:|
+| <img src="https://user-images.githubusercontent.com/37651620/102373927-d301b880-3fe8-11eb-85b7-2628268a0ccd.png" width="900"/> |
+| It's Live 🎉 Visit here ==> https://road-trip-map.netlify.app/ |
+
+<br/>
+
+---
+
+<br/>
+
